@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: cybersecurity-project
+Version: 0.1.0
+Summary: A cybersecurity project for AI course
+Author: Haris Khan
+Requires-Dist: python-dotenv
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pymongo
+Requires-Dist: certifi
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: summary
